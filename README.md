@@ -17,7 +17,7 @@ Abre `http://IP-DEL-SERVIDOR:7000/` para ver el estado y la URL del addon. En Nu
 | Clave | Descripción |
 |---|---|
 | `playlists` | Lista de `{ "name", "url" }` o `{ "name", "path" }` (M3U/M3U8 remota o local). `group` opcional para forzar el grupo. |
-| `acestream` | Canales sueltos: `{ "name", "id" (40 hex), "group", "logo", "epgId" }`. |
+| `acestream` | Canales sueltos: `{ "name", "id" (40 hex), "group", "logo", "epgId" }`. Para varias opciones del mismo canal usa `"ids": [ "id1", { "id": "id2", "label": "Calidad alta" } ]`. |
 | `epg` | Rutas o URLs de XMLTV (`.xml` o `.xml.gz`). Se pueden poner varias. |
 | `aceEngine` | URL del motor Ace Stream que sirve el HTTP API (por defecto `http://127.0.0.1:6878`). |
 | `aceExternalLink` | `true` añade una segunda opción `acestream://ID` para abrir en la app Ace Stream. |

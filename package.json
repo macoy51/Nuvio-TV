@@ -5,7 +5,7 @@
   "type": "module",
   "main": "src/server.js",
   "scripts": {
-    "start": "start:prod”: “node dist/src/main",
+    "start": "node src/server.js",
     "sample-epg": "node scripts/make-sample-epg.js"
   },
   "engines": {
