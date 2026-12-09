@@ -1,0 +1,29 @@
+{
+  "port": 7000,
+  "publicUrl": "",
+  "addonName": "Mis Canales",
+  "contentType": "tv",
+  "timezone": "Europe/Madrid",
+  "refreshMinutes": 180,
+
+  "aceEngine": "http://127.0.0.1:6878",
+  "aceExternalLink": false,
+
+  "playlists": [
+    { "name": "Mi lista", "path": "channels.m3u" }
+  ],
+
+  "acestream": [
+    {
+      "name": "Canal Acestream de ejemplo",
+      "id": "0000000000000000000000000000000000000000",
+      "group": "Acestream",
+      "logo": "",
+      "epgId": ""
+    }
+  ],
+
+  "epg": [
+    "epg.sample.xml"
+  ]
+}
